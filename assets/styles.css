@@ -100,6 +100,20 @@ h1, h2, h3, .brand, .eyebrow, .btn {
   box-shadow: 0 18px 40px rgba(0, 0, 0, .45);
 }
 
+/* Featured app (Skate Till Dawn) */
+.app-featured { grid-template-columns: 1fr; gap: 24px; padding: 0 0 32px; overflow: hidden; }
+.app-featured .banner { width: 100%; height: auto; display: block; aspect-ratio: 1024 / 500; object-fit: cover; }
+.app-featured .app-body { padding: 8px 32px 0; }
+.app-featured .features strong { color: #fff; font-weight: 600; }
+.gallery {
+  display: flex; gap: 14px; padding: 4px 32px 8px; overflow-x: auto;
+  scroll-snap-type: x proximity; scrollbar-width: thin; scrollbar-color: var(--line) transparent;
+}
+.gallery img {
+  height: 420px; width: auto; flex: none; border-radius: 14px; display: block;
+  scroll-snap-align: start; box-shadow: 0 14px 32px rgba(0, 0, 0, .45);
+}
+
 /* Contact */
 .contact { text-align: center; padding: 56px 0 72px; border-top: 1px solid var(--line); }
 .contact h2 { font-size: 32px; color: #fff; margin-bottom: 8px; }
@@ -126,5 +140,9 @@ h1, h2, h3, .brand, .eyebrow, .btn {
   .app { grid-template-columns: 1fr; padding: 24px; }
   .shots { overflow-x: auto; padding-bottom: 6px; }
   .shots img { height: 300px; }
+  .app-featured { padding: 0 0 24px; }
+  .app-featured .app-body { padding: 4px 24px 0; }
+  .gallery { padding: 4px 24px 8px; }
+  .gallery img { height: 340px; }
   .nav a { margin-left: 14px; }
 }
